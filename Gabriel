@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GABRϟEL Gaming Hub - Minecraft & Roblox 🇩🇴</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+        :root { --purple: #2E0854; --dark: #0a0a0a; --glow: 0 0 20px #8a2be2; }
+        body { background: linear-gradient(135deg, var(--dark), #1a0a2e); color: #fff; font-family: 'Arial', sans-serif; }
+        .navbar { background: rgba(10,10,10,0.9); backdrop-filter: blur(10px); }
+        .hero { background: url('https://media.forgecdn.net/attachments/1314/94/minecraft-9_2_2025-1_37_05-pm-png.png') center/cover; height: 100vh; display: flex; align-items: center; text-shadow: 2px 2px 4px #000; }
+        .hero h1 { font-size: 4rem; text-align: center; animation: glow 2s infinite; }
+        @keyframes glow { 0%,100%{text-shadow: var(--glow),0 0 40px #8a2be2;} 50%{text-shadow: var(--glow),0 0 60px #ff00ff;} }
+        .section { padding: 80px 0; }
+        .card { background: rgba(20,20,40,0.8); border: 1px solid #8a2be2; backdrop-filter: blur(10px); transition: transform 0.3s; }
+        .card:hover { transform: scale(1.05); box-shadow: var(--glow); }
+        .seed-box { background: linear-gradient(45deg, #2E0854, #4b0082); padding: 20px; border-radius: 15px; }
+        footer { background: var(--dark); padding: 40px 0; }
+        .flag { filter: drop-shadow(0 0 10px #ff0000); }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#"><i class="fas fa-gamepad me-2"></i>GABRϟEL Gaming <span class="flag">🇩🇴</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#minecraft">Minecraft</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#roblox">Roblox</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero d-flex flex-column justify-content-center align-items-center">
+        <h1 class="display-1 fw-bold">¡Bienvenido al Mundo de GABRϟEL! 🚀</h1>
+        <p class="fs-3 text-center mt-3">Minecraft Bedrock OP Seeds | Roblox Tips | 🇩🇴 Santo Domingo Gamer</p>
+        <a href="#minecraft" class="btn btn-primary btn-lg mt-4 px-5 py-3 fs-4">¡Explora Ahora!</a>
+    </section>
+
+    <!-- Minecraft Section -->
+    <section id="minecraft" class="section bg-dark">
+        <div class="container">
+            <h2 class="text-center mb-5"><i class="fas fa-cube me-3"></i>Minecraft Bedrock 1.21+</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="https://i.ytimg.com/vi/eY2srfQFsqM/maxresdefault.jpg" class="img-fluid rounded shadow-lg" alt="Aldea con 5 Herreros">
+                </div>
+                <div class="col-md-6">
+                    <div class="seed-box">
+                        <h3>🛠️ MEJOR SEED: 4312823219509787361</h3>
+                        <p><strong>Spawn:</strong> Aldea GIANT con <strong>5 Herreros</strong> (diamantes día 1!). 12 total en 7 aldeas. Trial Chambers, Netherite fácil.</p>
+                        <a href="https://www.chunkbase.com/apps/seed-map#4312823219509787361" target="_blank" class="btn btn-success w-100 mb-2">Ver en Chunkbase</a>
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/6v8vxcflk64" title="God Seed" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <h4>Mood Pack Púrpura Spooky</h4>
+                    <img src="https://media.forgecdn.net/attachments/1314/94/minecraft-9_2_2025-1_37_05-pm-png.png" class="img-fluid rounded" alt="Niebla Púrpura">
+                    <p>Niebla densa #2E0854. Descarga el JSON que te di y activa. ¡Vibe eterno!</p>
+                </div>
+                <div class="col-md-6">
+                    <h4>Pico GOD Comando</h4>
+                    <pre class="bg-black p-3 rounded"><code>/give @s netherite_pickaxe
+/enchant @s efficiency 32767
+/enchant @s fortune 255
+/enchant @s unbreaking 255
+/enchant @s mending 1</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roblox Section -->
+    <section id="roblox" class="section" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+        <div class="container">
+            <h2 class="text-center mb-5"><i class="fas fa-robot me-3"></i>Roblox Tips 2026</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="https://lifehacker.com/imagery/articles/01J7KPR6C66PDHEPD2QJXSH788/images-6.fill.size_2000x1125.v1752593137.png" class="img-fluid rounded shadow-lg" alt="Roblox Gameplay">
+                    <h4>¡Crea tu Cuenta YA!</h4>
+                    <ol>
+                        <li>Ve a <a href="https://www.roblox.com" target="_blank">roblox.com</a> > Sign Up.</li>
+                        <li>Username ideas: GABRϟEL_RD, ShadowGAB2026, TurboDominicano.</li>
+                        <li>Contraseña fuerte: Gabrϟel2026!DO</li>
+                        <li>Activa 2FA + Verificación Edad (selfie).</li>
+                    </ol>
+                </div>
+                <div class="col-md-6">
+                    <h4>Juegos TOP</h4>
+                    <ul class="list-group">
+                        <li class="list-group-item bg-transparent border-purple">Epic Minigames</li>
+                        <li class="list-group-item bg-transparent border-purple">Adopt Me</li>
+                        <li class="list-group-item bg-transparent border-purple">Brookhaven</li>
+                    </ul>
+                    <iframe width="100%" height="200" src="https://www.youtube.com/embed/IPrdX-h35go" title="Roblox Epic" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section bg-dark">
+        <div class="container text-center">
+            <h2>¡Únete al Squad! 🇩🇴</h2>
+            <p>Desde Santo Domingo, RD. Comparte tu seed o Roblox ID.</p>
+            <img src="https://i.ytimg.com/vi/kU1LdIUIrS4/maxresdefault.jpg" class="img-fluid rounded mx-auto d-block mb-4 flag" alt="Bandera RD Minecraft" style="max-width: 400px;">
+            <a href="mailto:gabrielgaming@rd.com" class="btn btn-purple btn-lg px-5">Contactar</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 GABRϟEL Gaming Hub. Hecho con ❤️ por Grok. #Minecraft #Roblox #RDGamer</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault(); document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').style.background = window.scrollY > 50 ? 'rgba(10,10,10,0.95)' : 'rgba(10,10,10,0.9)';
+        });
+    </script>
+</body>
+</html>
